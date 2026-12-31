@@ -1,0 +1,20 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1",
+  "app": "penguin",
+  "global": "__sveltekit_11tfxr1",
+  "start": "_app/immutable/entry/start.BBEzcDuf.js",
+  "appEntry": "_app/immutable/entry/app.DvSGBOr-.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1/_app/immutable/entry/start.BBEzcDuf.js",
+    "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1/_app/immutable/chunks/D1T9fU62.js",
+    "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1/_app/immutable/chunks/Dlc_SMu7.js",
+    "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1/_app/immutable/chunks/4Sn_wZCn.js",
+    "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1/_app/immutable/entry/app.DvSGBOr-.js",
+    "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1/_app/immutable/chunks/C1FmrZbK.js",
+    "https://yissok.github.io/penguin-dist/releases/94e1619ee1242287518ce7e9a53a4203c87505c2-52939096993-1/_app/immutable/chunks/uWuaCGb6.js"
+  ],
+  "viewport": "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
